@@ -135,3 +135,5 @@ dmypy.json
 .vscode/
 ## vim
 *.sw?
+
+TOOL_cloth_dynamics/
