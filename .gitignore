@@ -137,3 +137,8 @@ dmypy.json
 *.sw?
 
 TOOL_cloth_dynamics/
+tinygrad
+/big-lama.safetensors
+kernel/lean/.lake
+*.bak
+kernel/lean/c/*.o
